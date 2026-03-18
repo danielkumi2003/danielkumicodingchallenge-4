@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>CODING CHALLENGE 4</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    </head>
+
+    <body>
+
+        <header class="header">
+
+            <!-- Left: Logo -->
+            <div class="logo">DKTechnologies</div>
+
+            <!-- Hamburger Toggle Menu (CSS-only) -->
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <!-- Middle: Navigation -->
+            <nav class="nav">
+                <a href="#">HOME</a>
+                <a href="#">ABOUT</a>
+                <a href="#">FEATURED</a>
+                <a href="#">PROJECTS</a>
+                <a href="#">CONTACT</a>
+            </nav>
+
+            <!-- Right: Search + Voice + Cart -->
+            <div class="right-tools">
+                <span class="icon"><i class="fa-solid fa-magnifying-glass-location"></i></span>
+
+                <input type="text" class="search-bar" placeholder="Search...">
+
+                <span class="icon"><i class="fa-solid fa-microphone"></i></span>
+
+                <span class="icon"><i class="fa-solid fa-cart-shopping"></i></span>
+            </div>
+
+        </header>
+
+
+
+        <div class="wrapper">
+
+        <h1>CONTACT US</h1>
+
+        <div class="columns">
+
+            <!-- LEFT COLUMN CONTAINER -->
+            <div class="col">
+            <label>PLEASE SELECT A TOPIC RELATED TO YOUR INQUIRY<span>*</span></label>
+            <select>
+                <option>Select a topic</option>
+                <option>Finance</option>
+                <option>Marketing</option>
+                <option>Purchasing and Supply</option>
+            </select>
+
+            <label>MESSAGE<span>*</span></label>
+            <textarea class="message-box"></textarea>
+            </div>
+
+
+            <!-- RIGHT COLUMN CONTAINER -->
+            <div class="col">
+            <label>FIRST NAME<span>*</span></label>
+            <input type="text">
+
+            <label>LAST NAME<span>*</span></label>
+            <input type="text">
+
+            <label>E-MAIL<span>*</span></label>
+            <input type="email">
+            </div>
+        </div>
+        
+        <button>SEND</button>
+
+        </div>
+    </body>
+</html>
